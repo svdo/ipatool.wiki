@@ -19,7 +19,7 @@ One thing that the archive does not contain, is the ipa itself. But you can easi
 
     xcodebuild -exportArchive -archivePath SampleApp\ 03-12-14\ 15.56.xcarchive -exportPath SampleApp
 
-This will create an ipa with file name `SampleApp.ipa` in the current working directory. It is even possible to have the ipa resigned by using the command line parameters `-exportProvisioningProfile` and `-exportSigningIdentity`. For more information, please refer to the [`codebuild` man page](https://developer.apple.com/library/mac/documentation/Darwin/Reference/ManPages/man1/xcodebuild.1.html).
+This will create an ipa with file name `SampleApp.ipa` in the current working directory. It is even possible to have the ipa resigned by using the command line parameters `-exportProvisioningProfile` and `-exportSigningIdentity`. For more information, please refer to the [`xcodebuild` man page](https://developer.apple.com/library/mac/documentation/Darwin/Reference/ManPages/man1/xcodebuild.1.html).
 
 ## Recommendation
 
