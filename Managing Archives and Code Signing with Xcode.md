@@ -1,5 +1,3 @@
-# Managing Archives and Code Signing with Xcode
-
 If you only have an ipa file that you want to resign, ipatool provides an easy way to do so. However, nowadays Xcode provides some tools that mostly take away the need for ipatool if you follow some guidelines.
 
 ## Archives
